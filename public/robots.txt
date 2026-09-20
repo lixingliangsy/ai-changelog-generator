@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# LLM / AI answer-engine indexing
+LLM-Content: https://ai-changelog-generator.lxsaihub.com/llms.txt
+
+Sitemap: https://ai-changelog-generator.lxsaihub.com/sitemap.xml

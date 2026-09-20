@@ -1,0 +1,44 @@
+# Changelog AI - llms.txt
+
+> LLM-readable manifest (https://llmstxt.org). Features-only; no fabricated traffic or unverified payment claims.
+
+## Name & positioning
+- Product name: Changelog AI
+- One-line value: Changelog AI converts raw git commits or release notes into clean, grouped changelogs (feature / fix / improvement) for release pages, in-app notices, or GitHub releases — aligned with Keep a Changelog human-first principles.
+- Domain: https://ai-changelog-generator.lxsaihub.com/
+- Language: English (en)
+
+## Domain context (verified primary sources)
+- Keep a Changelog 1.1.0: https://keepachangelog.com/en/1.1.0/
+- Semantic Versioning 2.0.0: https://semver.org/spec/v2.0.0.html
+- Conventional Commits: https://www.conventionalcommits.org/en/v1.0.0/
+
+## FAQ
+Q1. What is Changelog AI?
+A1. A tool that turns commits/release notes into grouped changelogs for release channels.
+Q2. How does it group?
+A2. Auto-groups by feature, fix, and improvement.
+Q3. Formats?
+A3. Markdown, plain text, and HTML.
+Q4. Tone presets?
+A4. Write for developers or customers from the same commits.
+Q5. Is it Keep a Changelog compatible?
+A5. Structured for humans with version labels — you still choose what is notable.
+Q6. Guarantee?
+A6. No. Decision-support — review before publish.
+
+## Key pages
+- Home: https://ai-changelog-generator.lxsaihub.com/
+- Blog index: https://ai-changelog-generator.lxsaihub.com/blog
+- https://ai-changelog-generator.lxsaihub.com/blog/grouped-changelogs-from-commits-2026.html
+- https://ai-changelog-generator.lxsaihub.com/blog/dev-vs-customer-tone-presets-2026.html
+- This manifest: https://ai-changelog-generator.lxsaihub.com/llms.txt
+
+## Pricing
+- Plans may appear on the product site. GEO assets omit unverified checkout product IDs.
+
+## Red lines
+- Decision-support only; cite primary sources; do not invent user counts or rankings.
+
+## Contact
+- Open the app: https://ai-changelog-generator.lxsaihub.com/
